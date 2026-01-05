@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Exclusive 18+ Content</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noimageindex">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0e0e0e;
+      color: #fff;
+    }
+    a { color: #ff4d6d; text-decoration: none; }
+
+    /* Age Gate */
+    #age-gate {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.95);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+    }
+    .age-box {
+      max-width: 400px;
+      padding: 25px;
+      background: #1a1a1a;
+      text-align: center;
+      border-radius: 10px;
+    }
+    .age-box button {
+      padding: 10px 18px;
+      margin: 10px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .yes { background: #ff4d6d; color: #fff; }
+    .no { background: #444; color: #ccc; }
+
+    header {
+      padding: 15px;
+      text-align: center;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .ad {
+      margin: 15px auto;
+      text-align: center;
+      background: #111;
+      padding: 10px;
+      border-radius: 6px;
+    }
+
+    .content {
+      padding: 15px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .thumb {
+      background: #222;
+      height: 160px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: #aaa;
+    }
+
+    .cta {
+      margin: 25px 0;
+      padding: 15px;
+      background: #1a1a1a;
+      text-align: center;
+      border-radius: 8px;
+    }
+
+    footer {
+      font-size: 12px;
+      color: #aaa;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- AGE GATE -->
+<div id="age-gate">
+  <div class="age-box">
+    <h2>🔞 Adults Only (18+)</h2>
+    <p>This site contains adult content intended for mature audiences.</p>
+    <button class="yes" onclick="enterSite()">I’m 18+</button>
+    <button class="no" onclick="leaveSite()">Leave</button>
+  </div>
+</div>
+
+<header>
+  Exclusive Adult Content
+</header>
+
+<!-- TOP AD -->
+<div class="ad">
+  <!-- AD CODE HERE (Banner / Native) -->
+</div>
+
+<div class="content">
+
+  <p>Private previews curated for mature audiences only. Scroll to explore.</p>
+
+  <!-- NATIVE AD -->
+  <div class="ad">
+    <!-- AD CODE HERE (Native Ad) -->
+  </div>
+
+  <!-- TEASER GALLERY -->
+  <div class="gallery">
+    <div class="thumb">Preview 1 (Blurred)</div>
+    <div class="thumb">Preview 2 (Blurred)</div>
+    <div class="thumb">Preview 3 (Blurred)</div>
+    <div class="thumb">Preview 4 (Blurred)</div>
+  </div>
+
+  <!-- SOFT CTA -->
+  <div class="cta">
+    <p>Want full uncensored access?</p>
+    <a href="#" target="_blank">Continue to full content →</a>
+  </div>
+
+  <!-- BOTTOM AD -->
+  <div class="ad">
+    <!-- AD CODE HERE -->
+  </div>
+
+</div>
+
+<footer>
+  18+ Only · All models are 18 or older · Privacy Policy · DMCA<br>
+  This site is for entertainment purposes only.
+</footer>
+
+<script>
+  function enterSite() {
+    document.getElementById("age-gate").style.display = "none";
+    document.cookie = "age_verified=true; max-age=86400; path=/";
+  }
+
+  function leaveSite() {
+    window.location.href = "https://www.google.com";
+  }
+
+  if (document.cookie.includes("age_verified=true")) {
+    document.getElementById("age-gate").style.display = "none";
+  }
+</script>
+
+</body>
+</html>
